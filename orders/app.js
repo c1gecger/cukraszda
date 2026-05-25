@@ -1,10 +1,14 @@
 import express from 'express'
 import * as db from './data/db.js'
 
+import cors from 'cors';
+
+
+
 const app = express();
 
 app.use(express.json());
-
+app.use(cors());
 const PORT = 3000;
 
 app.get('/orders',(req,res) =>{

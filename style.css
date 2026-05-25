@@ -1,0 +1,27 @@
+div, h1, footer{
+    text-align: center;
+}
+
+footer>button{
+    border: solid 2px gray;
+    border-radius: 5px;
+    font-size: 16px;
+    height: 10vh;
+}
+
+footer{
+    background-color: lightcoral;
+    width: 100%;
+    height: 15vh;
+    position: fixed;
+    bottom: 0;
+}
+
+#newOrder{
+    position: fixed;
+    bottom: 25vh;
+}
+
+#newOrder>.card{
+    width: 20vw;
+}
