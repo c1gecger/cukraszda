@@ -9,7 +9,7 @@ db.prepare(`CREATE TABLE IF NOT EXISTS orders(
     deadline STRING)`).run()
 
 export const getAllOrders = () => db.prepare('SELECT * FROM orders').all()
-export const getOrderById = (id) => db.prepare('SELECT * FROM orders WEHRE id = ?').get(id)
+export const getOrderById = (id) => db.prepare('SELECT * FROM orders WHERE id = ?').get(id)
 export const saveOrder = (name,product,deadline) => db.prepare('INSERT INTO orders (name,product,deadline) VALUES (?,?,?)').run(name,product,deadline)
 export const deleteOrder = (id) => db.prepare('DELETE FROM orders WHERE id = ?').run(id)
 
