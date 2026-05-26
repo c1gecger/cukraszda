@@ -18,7 +18,7 @@ const { orderNumber } = db
   .get();
 
 if (orderNumber == 0) {
-  saveOrder("Twilight Sparkle", "Birthday cake, Banana bread","2026.06.10");
-  saveOrder("Apple Jack", "12 Apple cupcakes","2026.07.20");
-  saveOrder("Rainbow Dash", "Rainbow chimney cake","2026.05.29");
-  saveOrder("Flutter Shy", "Sour dough bred, carot cake", "2026.06.07.");}
+  saveOrder("Twilight Sparkle", "Birthday cake, Banana bread","2026-06-10");
+  saveOrder("Apple Jack", "12 Apple cupcakes","2026-07-20");
+  saveOrder("Rainbow Dash", "Rainbow chimney cake","2026-05-29");
+  saveOrder("Flutter Shy", "Sour dough bred, carot cake", "2026-06-07");}

@@ -24,14 +24,14 @@ app.get('/orders/:id',(req,res) =>{
     const order = db.getOrderById(id)
     if(!order)
     {
-        return res.status(200).json({message:"Order not found"})
+        return res.status(400).json({message:"Order not found"})
     }
     return res.status(200).json(order)
 })
 app.post('/orders',(req,res) =>{
     const {name,product,deadline} = req.body
     if(!name || !product || !deadline)
-    {return res.status(200).json({message:"Missing data"})}
+    {return res.status(400).json({message:"Hiányos adatok"})}
     const saved = db.saveOrder(name,product,deadline)
     return res.status(201).json(saved.lastInsertRowid)
 })
@@ -39,7 +39,7 @@ app.delete('/orders/:id',(req,res) =>{
     const id = +req.params.id;
     if(!id)
     {
-        return res.status(200).json({message:"Missing id"})
+        return res.status(400).json({message:"Missing id"})
     }
     const order = db.getOrderById(id)
     if(!order)

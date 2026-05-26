@@ -8,32 +8,33 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>Rendelések</title>
 </head>
-<body>
+<body onload="load()">
     <h1 >Rendelések</h1>
     
     <div class="container">
         <div class="row"></div>
     </div>
-
-    <div class="container" id="newOrder">
-        
-                <div class="card" >
-                    <div class="card-header">
-                        <input type="text" placeholder="Név">
-                    </div>
-                    <div class="card-body">
-                        <input type="text" placeholder="Rendelés"><br>
-                        <label for="deadline">Határidő: </label><input type="date" name="deadline">
-                    </div>
-                    <div class="card-footer">
-                        <button>Hozzáadás</button>
+<div id="bg"><div class="container position-fixed top-50 start-50 translate-middle">
+                <div class=" d-flex justify-content-center">
+                    <div class="card" id="newOrder">
+                        <div class="card-header">
+                            <input type="text" placeholder="Név">
+                        </div>
+                        <div class="card-body">
+                            <input type="text" placeholder="Rendelés"><br>
+                            <label for="deadline">Határidő: </label><input type="date" name="deadline">
+                        </div>
+                        <div class="card-footer">
+                            <button onclick="saveOrder()">Hozzáadás</button>
+                        </div>
                     </div>
                 </div>
            
-    </div>
+    </div></div>
+    
 
     <footer class="p-2">
-        <button>Új rendelés</button>
+        <button onclick="displayNewOrder()">Új rendelés</button>
     </footer>
     
     <script src="script.js"></script>
